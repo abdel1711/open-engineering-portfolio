@@ -70,3 +70,7 @@ See [contribution guidance](CONTRIBUTING.md), [security policy](SECURITY.md), [c
 **Project website:** https://abdel1711.github.io/open-engineering-portfolio/
 
 **V7 maintenance:** see [container security review](reports/V7-SECURITY.md) for the initial scanner findings, applied updates and remaining production blockers. The periodic vulnerability gate is not bypassed. The [installable preview](https://github.com/abdel1711/open-engineering-portfolio/releases/tag/portfolio-v0.6.0-preview) is not production certified.
+
+## V8 trust and maintenance
+
+The runtime and development dependency locks record exact versions and SHA-256 hashes. GitHub Actions use verified commit references. Private vulnerability reporting is enabled. The [fuzzing campaign](reports/v8-fuzz.json) ran 10,000 Atheris inputs with no crash; the [quality report](reports/v8-gates.json) preserves tool outcomes. The container security gate remains unsuppressed. The 0.3.1 package attestation is only valid when verified against the actual artifact. No open-source license or community adoption is claimed.

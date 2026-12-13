@@ -72,3 +72,5 @@ The packaged fixture is the only permitted active probe. Trusted external script
 can be discovered without invoking tools. This is a local stdio audit preview,
 not comprehensive protocol certification. No open-source license has been
 selected; this package is not published to PyPI.
+
+The 0.3.1 preview uses a locked build environment and the attested-package workflow. The 0.3.0 installation evidence remains historical.
