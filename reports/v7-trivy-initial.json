@@ -1,0 +1,458 @@
+{
+  "source_run": "https://github.com/abdel1711/open-engineering-portfolio/actions/runs/49177714279",
+  "findings": [
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "bsdutils",
+      "installed": "1:2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "bsdutils",
+      "installed": "1:2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "bsdutils",
+      "installed": "1:2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "bsdutils",
+      "installed": "1:2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-54369",
+      "package": "libacl1",
+      "installed": "2.3.2-2+b1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "libblkid1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "libblkid1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "libblkid1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "libblkid1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-136270",
+      "package": "libc-bin",
+      "installed": "2.41-12+deb13u5",
+      "fixed": "2.41-12+deb13u6",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-136270",
+      "package": "libc6",
+      "installed": "2.41-12+deb13u5",
+      "fixed": "2.41-12+deb13u6",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "liblastlog2-2",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "liblastlog2-2",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "liblastlog2-2",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "liblastlog2-2",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "libmount1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "libmount1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "libmount1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "libmount1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2025-69720",
+      "package": "libncursesw6",
+      "installed": "6.5+20250216-2",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "libsmartcols1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "libsmartcols1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "libsmartcols1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "libsmartcols1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-119373",
+      "package": "libsqlite3-0",
+      "installed": "3.46.1-7+deb13u2",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-119374",
+      "package": "libsqlite3-0",
+      "installed": "3.46.1-7+deb13u2",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-119379",
+      "package": "libsqlite3-0",
+      "installed": "3.46.1-7+deb13u2",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-107494",
+      "package": "libssl3t64",
+      "installed": "3.5.9-1~deb13u1",
+      "fixed": "3.5.10-1~deb13u1",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-124709",
+      "package": "libssl3t64",
+      "installed": "3.5.9-1~deb13u1",
+      "fixed": "3.5.10-1~deb13u1",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-16742",
+      "package": "libsystemd0",
+      "installed": "257.13-1~deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2025-69720",
+      "package": "libtinfo6",
+      "installed": "6.5+20250216-2",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-16742",
+      "package": "libudev1",
+      "installed": "257.13-1~deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "libuuid1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "libuuid1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "libuuid1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "libuuid1",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-124851",
+      "package": "libzstd1",
+      "installed": "1.5.7+dfsg-1",
+      "fixed": "1.5.7+dfsg-1+deb13u1",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "login",
+      "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "login",
+      "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "login",
+      "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "login",
+      "installed": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "mount",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "mount",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "mount",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "mount",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2025-69720",
+      "package": "ncurses-base",
+      "installed": "6.5+20250216-2",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2025-69720",
+      "package": "ncurses-bin",
+      "installed": "6.5+20250216-2",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-107494",
+      "package": "openssl",
+      "installed": "3.5.9-1~deb13u1",
+      "fixed": "3.5.10-1~deb13u1",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-124709",
+      "package": "openssl",
+      "installed": "3.5.9-1~deb13u1",
+      "fixed": "3.5.10-1~deb13u1",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-107494",
+      "package": "openssl-provider-legacy",
+      "installed": "3.5.9-1~deb13u1",
+      "fixed": "3.5.10-1~deb13u1",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-124709",
+      "package": "openssl-provider-legacy",
+      "installed": "3.5.9-1~deb13u1",
+      "fixed": "3.5.10-1~deb13u1",
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-9538",
+      "package": "perl-base",
+      "installed": "5.40.1-6+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-76642",
+      "package": "util-linux",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78408",
+      "package": "util-linux",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78409",
+      "package": "util-linux",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    },
+    {
+      "target": "portfolio-validation:scan (debian 13.8)",
+      "id": "CVE-2026-78410",
+      "package": "util-linux",
+      "installed": "2.41.5-0+deb13u1",
+      "fixed": null,
+      "severity": "HIGH"
+    }
+  ],
+  "total_package_findings": 56,
+  "distinct_ids": 15,
+  "with_fixed_version": 9,
+  "without_fixed_version": 47,
+  "secret_findings": 0
+}

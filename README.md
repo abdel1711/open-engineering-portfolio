@@ -66,3 +66,7 @@ See [contribution guidance](CONTRIBUTING.md), [security policy](SECURITY.md), [c
 ## V6 installable preview and maintenance
 
 [Engineering MCP Audit 0.3.0](mcp-validation-toolkit/README.md) is a packaged local stdio audit. See the [actual installation report and artifact hashes](reports/v6-package.json), [V6 quality reports](reports/v6-gates.json), [maintenance policy](MAINTAINERS.md), [roadmap](ROADMAP.md) and [documentation page](docs/index.html). The source is public; no open-source license has been selected.
+
+**Project website:** https://abdel1711.github.io/open-engineering-portfolio/
+
+**V7 maintenance:** see [container security review](reports/V7-SECURITY.md) for the initial scanner findings, applied updates and remaining production blockers. The periodic vulnerability gate is not bypassed. The [installable preview](https://github.com/abdel1711/open-engineering-portfolio/releases/tag/portfolio-v0.6.0-preview) is not production certified.
