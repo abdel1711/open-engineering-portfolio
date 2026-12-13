@@ -1,0 +1,2 @@
+# Native SDK required by the MCP integration demonstration.
+mcp==2.3.0

@@ -4,7 +4,7 @@
 
 A proposed library for recording, retrieving, versioning and exporting context artifacts across agent workflows.
 
-Status: design / pre-alpha.
+Status: initial educational proof of concept; broader roadmap remains design / pre-alpha.
 
 ## Proposed features
 
@@ -35,3 +35,9 @@ src/agent_context/ (schema, storage, retrieval, policies, export); examples/; te
 V0.1: schema and local storage. V0.2: retrieval, versioning and deduplication. V0.3: adapters, budget policy and audit export. Later: optional interoperable connectors.
 
 Success criteria: deterministic IDs where appropriate, no silent overwrites, export/import round trips, enforced access boundaries and transparent provenance. No private conversation histories or provider credentials included.
+
+## Executable demonstration (V0.1)
+
+Deterministic content IDs, deduplication, explicit scope filtering and character budgets on synthetic records. Not a complete persistent store or production authorization system.
+
+From this directory, run `python -B -m unittest discover -p test*.py -v`. Run `python poc.py` for the demonstration. See the root README for dependencies and shared validation.

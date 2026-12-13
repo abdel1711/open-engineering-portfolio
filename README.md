@@ -4,7 +4,7 @@
 
 Ten independent project concepts, each with a concrete problem, a proposed architecture, input/output contracts, a synthetic or public-data demonstration, and a staged roadmap.
 
-> **Current status: design / pre-alpha.** This repository contains research specifications and a small executable SQLite data-quality proof of concept. No production readiness or adoption is claimed.
+> **Current status: design / pre-alpha.** This repository contains research specifications and ten small executable educational demonstrations. No production readiness or adoption is claimed.
 
 | Project | Question it aims to answer |
 | --- | --- |
@@ -29,10 +29,20 @@ Ten independent project concepts, each with a concrete problem, a proposed archi
 
 ## What's next?
 
-Select a narrow first implementation, establish licensing, and produce executable examples and independent tests before making release claims. The roadmaps are proposals, not delivery commitments.
+Extend the narrow demonstrations, establish licensing, and independently measure full research hypotheses before making release claims. The roadmaps are proposals, not delivery commitments.
 
 Feedback on scope, relevant existing tools and missing use cases is welcome through GitHub discussions or issues if enabled.
 
 ## License and status
 
 This public repository is a design portfolio. A license has not yet been selected; no open-source license is asserted. Do not assume permission to reuse or redistribute its contents beyond applicable law and GitHub's terms. Project descriptions were prepared with AI assistance.
+
+## Run all demonstrations' tests
+
+Python 3.12 is the reference environment. Create a fresh virtual environment, install `requirements.txt`, and run `python -B validate.py`. Each lab runs in its own subprocess. To use the isolated container, run `docker compose build` then `docker compose run --rm validation`. The container uses no external network at runtime. CI runs the same test command. Container and CI results must be checked separately.
+
+Every project has a limited educational demonstration. A passing test is evidence for its stated scope only, not for the wider research proposal.
+
+## Validation evidence
+
+The current demonstrations passed 44 tests on Windows and 44 in an isolated Linux Docker container. See the [actual runner reports](reports/README.md) and [GitHub Actions](https://github.com/abdel1711/open-engineering-portfolio/actions). This is scoped POC evidence, not production certification.

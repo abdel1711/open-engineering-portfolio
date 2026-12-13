@@ -4,7 +4,7 @@
 
 An experimental, architecture-agnostic toolkit proposal for teacher-student knowledge distillation and transparent quality-versus-cost comparison.
 
-Status: design / pre-alpha. No trained models, performance gains or validated benchmarks are claimed.
+Status: initial educational proof of concept; broader roadmap remains design / pre-alpha. No trained models, performance gains or validated benchmarks are claimed.
 
 ## Core experiment
 
@@ -72,3 +72,9 @@ Success criteria: correct loss computation, independent test evaluation, fair ba
 ## Non-goals
 
 No proprietary model extraction, unauthorized use of model outputs, claim of reproducing a teacher exactly, or publication of private weights or data.
+
+## Executable demonstration (V0.1)
+
+Binary soft-target learning with an explicit teacher function, a smaller linear student and independently seeded synthetic train/test data. This is a minimal numerical demonstration, not a deep network or measured deployment speedup.
+
+From this directory, run `python -B -m unittest discover -p test*.py -v`. Run `python poc.py` for the demonstration. See the root README for dependencies and shared validation.

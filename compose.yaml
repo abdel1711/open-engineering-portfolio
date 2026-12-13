@@ -1,0 +1,10 @@
+services:
+  validation:
+    build: .
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+    command: ["python", "-B", "validate.py"]

@@ -4,7 +4,7 @@
 
 A general-purpose Python toolkit proposal for global sensitivity analysis, design of experiments, uncertainty propagation and reproducible optimization. Any deterministic or stochastic function can be supplied through a small model interface; no domain-specific simulator is bundled.
 
-Status: design / pre-alpha. The features below are planned, not implemented or validated.
+Status: initial educational proof of concept; broader roadmap remains design / pre-alpha. The features below are planned, not implemented or validated.
 
 ## Why this matters
 
@@ -63,3 +63,9 @@ Success criteria: reproducible sample generation, documented assumptions, correc
 ## Non-goals
 
 No domain-specific physics, geometry, hardware, private datasets or proprietary optimizer implementation. Prefer established numerical libraries rather than rewriting their algorithms.
+
+## Executable demonstration (V0.1)
+
+Monte Carlo first- and total-order Sobol index estimates using Jansen estimators. Tests compare against analytical additive and interaction examples. Low-discrepancy Sobol sequences, Morris and optimizers remain planned.
+
+From this directory, run `python -B -m unittest discover -p test*.py -v`. Run `python poc.py` for the demonstration. See the root README for dependencies and shared validation.

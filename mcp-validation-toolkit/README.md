@@ -35,3 +35,9 @@ src/mcp_validation/ (client, discovery, contracts, runner, reports); fixtures/; 
 V0.1: discovery and contract checks. V0.2: safe fixture runner and diagnostics. V0.3: CI integration, reporting and versioned compatibility profiles. Later: optional transport-specific testing.
 
 Success criteria: reproducible results, no real side-effectful tool calls by default, secret-safe logs, explicit unsupported capabilities and no fabricated passes. Prefer official SDKs and existing test frameworks; complement rather than duplicate them.
+
+## Executable demonstration (V0.1)
+
+Native SDK stdio server, initialization, tool discovery, schema inspection, actual tool invocation and malformed-argument handling. Requires the pinned MCP SDK. This is not a full conformance suite.
+
+From this directory, run `python -B -m unittest discover -p test*.py -v`. Run `python poc.py` for the demonstration. See the root README for dependencies and shared validation.

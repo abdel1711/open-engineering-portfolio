@@ -4,7 +4,7 @@
 
 A proposed toolkit for configuration validation, deployment preflight checks and evidence collection across development environments.
 
-Status: design / pre-alpha.
+Status: initial educational proof of concept; broader roadmap remains design / pre-alpha.
 
 ## Proposed features
 
@@ -35,3 +35,9 @@ src/devops_toolkit/ (policy, runner, adapters, evidence); examples/; tests/; doc
 V0.1: check manifest and read-only runner. V0.2: Docker adapter and health checks. V0.3: CI examples and evidence report. Later: additional environment adapters.
 
 Success criteria: safe defaults, bounded execution, repeatable checks, meaningful exit codes and no secret leakage. Native tools produce results; the toolkit orchestrates and reports them.
+
+## Executable demonstration (V0.1)
+
+Read-only native subprocess checks for Python and SQLite, allowlist and timeouts. No deployment engine or production audit coverage yet.
+
+From this directory, run `python -B -m unittest discover -p test*.py -v`. Run `python poc.py` for the demonstration. See the root README for dependencies and shared validation.
