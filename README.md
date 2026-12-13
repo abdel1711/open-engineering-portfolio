@@ -39,16 +39,26 @@ This public repository is a design portfolio. A license has not yet been selecte
 
 ## Run all demonstrations' tests
 
-Python 3.12 is the reference environment. Create a fresh virtual environment, install `requirements.txt`, and run `python -B validate.py`. Each lab runs in its own subprocess. To use the isolated container, run `docker compose build` then `docker compose run --rm validation`. The container uses no external network at runtime. CI runs the same test command. Container and CI results must be checked separately.
+Python 3.12 is the reference environment. Create a fresh virtual environment, install `requirements.lock.txt` with `python -m pip install --require-hashes -r requirements.lock.txt`, and run `python -B validate.py`. Each lab runs in its own subprocess. To use the isolated container, run `docker compose build` then `docker compose run --rm validation`. The container uses no external network at runtime. CI runs the same test command. Container and CI results must be checked separately.
 
 Every project has a limited educational demonstration. A passing test is evidence for its stated scope only, not for the wider research proposal.
 
 ## Validation evidence
 
-The current demonstrations passed 44 tests on Windows and 44 in an isolated Linux Docker container. See the [actual runner reports](reports/README.md) and [GitHub Actions](https://github.com/abdel1711/open-engineering-portfolio/actions). This is scoped POC evidence, not production certification.
+The historical V3 demonstrations passed 44 tests on Windows and 44 in an isolated Linux Docker container. See the [actual runner reports](reports/README.md) and [GitHub Actions](https://github.com/abdel1711/open-engineering-portfolio/actions). This is scoped POC evidence, not production certification.
 
 ## Flagship workflows (V4)
 
 Three labs now include reusable or comparative workflows beyond the initial educational examples: [native scientific analysis](sensitivity-lab), [MCP contract audit](mcp-validation-toolkit), and [HTTP token-exposure comparison](secure-frontend-lab). All other labs and their original tests remain available. Full research hypotheses and production readiness remain unverified.
 
 V4 validation: 62 tests passed on Windows and 62 on Linux Docker. See [V4 evidence](reports/README.md#v4-evidence).
+
+## Quality and maintenance
+
+See [contribution guidance](CONTRIBUTING.md), [security policy](SECURITY.md), [change history](CHANGELOG.md) and [agent instructions](AGENTS.md). The runtime dependency lock records resolved versions and SHA-256 hashes. Quality checks are scoped to this public repository; no external certification is implied.
+
+### V5 measured quality
+
+80 tests passed in a clean Windows environment; combined measured coverage 90.42%. See [quality evidence](reports/V5-QUALITY.md) for the actual reports, scope and outstanding findings.
+
+[![CI](https://github.com/abdel1711/open-engineering-portfolio/actions/workflows/validate.yml/badge.svg)](https://github.com/abdel1711/open-engineering-portfolio/actions/workflows/validate.yml)

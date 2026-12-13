@@ -6,3 +6,9 @@ __pycache__
 .venv
 .env
 reports
+
+quality-output
+.ruff_cache
+.coverage*
+dist
+build

@@ -1,0 +1,17 @@
+name: Bug report
+description: Reproduce a problem using synthetic inputs
+title: "[Bug] "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction and expected behavior
+      description: No private data, secrets or security vulnerability details.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and actual result
+    validations:
+      required: true

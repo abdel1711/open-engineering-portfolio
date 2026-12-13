@@ -2,3 +2,11 @@ __pycache__/
 *.py[cod]
 .venv/
 .env
+
+.coverage*
+.ruff_cache/
+quality-output/
+dist/
+build/
+*.egg-info/
+!.coveragerc
