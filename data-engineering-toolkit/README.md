@@ -4,7 +4,7 @@
 
 A proposed collection of interoperable tools for data contracts, metadata validation, quality tests and lineage examples.
 
-Status: design / pre-alpha.
+Status: initial proof of concept for SQLite nullability and uniqueness checks; remaining features are planned.
 
 ## Proposed features
 
@@ -35,3 +35,7 @@ src/data_engineering_toolkit/ (contracts, adapters, quality, lineage, reports); 
 V0.1: contracts and SQL checks. V0.2: lineage event integration and metadata adapter. V0.3: CI examples and quality reports. Later: optional interoperability with catalog platforms.
 
 Success criteria: independently reproducible checks, documented thresholds, no invented lineage and clear distinction between catalog metadata and runtime evidence. Prefer established engines and standards.
+
+## Executable proof of concept
+
+From this directory, run `python -m unittest -v test_quality.py` and `python demo.py`. Uses the Python standard library and SQLite; no external data. This initial example does not implement full data contracts, lineage or production integration.

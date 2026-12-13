@@ -2,9 +2,9 @@
 
 **Practical research directions for reproducible scientific computing, machine learning and software engineering.**
 
-Seven independent project concepts, each with a concrete problem, a proposed architecture, input/output contracts, a synthetic or public-data demonstration, and a staged roadmap.
+Ten independent project concepts, each with a concrete problem, a proposed architecture, input/output contracts, a synthetic or public-data demonstration, and a staged roadmap.
 
-> **Current status: design / pre-alpha.** This repository contains specifications only. No software implementation, benchmarks, test passes, production readiness or adoption are claimed.
+> **Current status: design / pre-alpha.** This repository contains research specifications and a small executable SQLite data-quality proof of concept. No production readiness or adoption is claimed.
 
 | Project | Question it aims to answer |
 | --- | --- |
@@ -15,6 +15,9 @@ Seven independent project concepts, each with a concrete problem, a proposed arc
 | [GraphRAG Toolkit](graphrag-toolkit/README.md) | How can retrieved evidence be traced through a document graph? |
 | [Data Engineering Toolkit](data-engineering-toolkit/README.md) | How can data contracts, quality checks and lineage be made reproducible? |
 | [DevOps Automation Toolkit](devops-automation-toolkit/README.md) | How can deployment readiness be measured and audited? |
+| [Predictive Graph Intelligence](predictive-graph-intelligence/README.md) | Can latent prediction improve graph retrieval? |
+| [Entity-Relation Attention Lab](entity-relation-attention-lab/README.md) | Can structured relations inform attention? |
+| [Secure Frontend Lab](secure-frontend-lab/README.md) | How does server-side token handling change browser security? |
 
 ## Engineering approach
 
@@ -26,7 +29,7 @@ Seven independent project concepts, each with a concrete problem, a proposed arc
 
 ## What's next?
 
-Select a narrow first implementation, establish licensing, and produce executable examples and independent tests before making release claims. The seven roadmaps are proposals, not delivery commitments.
+Select a narrow first implementation, establish licensing, and produce executable examples and independent tests before making release claims. The roadmaps are proposals, not delivery commitments.
 
 Feedback on scope, relevant existing tools and missing use cases is welcome through GitHub discussions or issues if enabled.
 
