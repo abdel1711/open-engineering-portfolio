@@ -2,7 +2,7 @@
 
 | Area | Current scope | Next measurable milestone |
 | --- | --- | --- |
-| MCP audit | Installable Python 3.12 stdio preview | Independently reviewed contract coverage; additional transports only after test design |
+| MCP audit | Installable Python 3.12 stdio preview with strict contract regression checks | Independently reviewed contract coverage; additional transports only after test design |
 | Sensitivity | Public SALib/SciPy benchmarks | Expanded analytic benchmarks and convergence study |
 | Secure frontend | Loopback HTTP comparison | Isolated browser and real standards-based identity integration |
 | Distillation | Synthetic numerical teacher/student | Reproducible neural-network experiment |

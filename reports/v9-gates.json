@@ -1,0 +1,19 @@
+{
+  "exit_codes": {
+    "ruff": 0,
+    "format": 0,
+    "tests": 0,
+    "coverage_erase": 0,
+    "coverage_tests": 0,
+    "coverage_combine": 0,
+    "coverage_report": 0,
+    "coverage_threshold": 0,
+    "bandit_raw": 1,
+    "bandit_threshold": 0,
+    "dependency_audit": 0,
+    "sbom": 0
+  },
+  "configured_gates_passed": true,
+  "bandit_raw_is_retained": true,
+  "scope": "public labs, not production certification"
+}

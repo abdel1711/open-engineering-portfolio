@@ -74,3 +74,23 @@ not comprehensive protocol certification. No open-source license has been
 selected; this package is not published to PyPI.
 
 The 0.3.1 preview uses a locked build environment and the attested-package workflow. The 0.3.0 installation evidence remains historical.
+
+
+## Contract regression audit (0.4.0)
+
+Capture a baseline from a trusted local server and compare after an upgrade:
+
+```sh
+engineering-mcp-audit --server example_server.py --include-contract > baseline.json
+engineering-mcp-audit --server example_server.py --baseline baseline.json
+```
+
+The baseline contains the actual SDK-discovered input and output schemas, not
+fabricated expected results. A strict structural comparison lists added,
+removed and changed tools and SHA-256 fingerprints. JSON object key order is
+ignored; other differences, including descriptions inside schemas and added
+tools, are changes. This is intentionally not a semantic compatibility check.
+Exit 0 = identical valid contract, 1 = drift or failed checks, 2 = blocked or
+invalid baseline. Baselines are limited to 2 MB; schema metadata may be
+sensitive, so keep snapshots local unless explicitly reviewed for publication.
+No external tool is invoked during discovery.

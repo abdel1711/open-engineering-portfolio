@@ -13,11 +13,11 @@ def read(name):
 
 
 def main():
-    tests = read("v6-tests.json")
-    coverage = read("v6-coverage.json")["totals"]
-    package = read("v6-package.json")
-    gates = read("v6-gates.json")
-    bandit = read("v6-bandit.json")["results"]
+    tests = read("v9-tests.json")
+    coverage = read("v9-coverage.json")["totals"]
+    package = read("v9-package.json")
+    gates = read("v9-gates.json")
+    bandit = read("v9-bandit.json")["results"]
     rows = "".join(
         f'<tr><td><a href="{BASE}/tree/main/{html.escape(x["lab"], quote=True)}">{html.escape(x["lab"])}</a></td><td>{html.escape(x["status"])}</td><td>{x["tests_run"]}</td></tr>'
         for x in tests["labs"]
@@ -34,7 +34,7 @@ h1 {{font-size:clamp(2rem,6vw,3.8rem);line-height:1.05}} .sub {{color:gray;max-w
 table {{width:100%;border-collapse:collapse}} th,td {{text-align:left;border-bottom:1px solid gray;padding:10px}}
 a {{color:inherit;text-underline-offset:3px}} footer {{margin-top:32px;border-top:1px solid gray;padding-top:16px}} code {{overflow-wrap:anywhere}}
 </style></head><body>
-<header><p>PUBLIC ENGINEERING PREVIEW · V6</p><h1>Research ideas.<br>Executable evidence.</h1>
+<header><p>PUBLIC ENGINEERING PREVIEW · V9</p><h1>Research ideas.<br>Executable evidence.</h1>
 <p class="sub">Independent educational labs in scientific computing, machine learning, MCP, graph retrieval, data engineering and security.</p>
 <p><a href="{BASE}">Source repository</a> · <a href="{BASE}/actions">Live CI</a> · <a href="{BASE}/tree/main/reports">Raw reports</a></p></header>
 <section class="metrics" aria-label="Measured results">
@@ -44,9 +44,9 @@ a {{color:inherit;text-underline-offset:3px}} footer {{margin-top:32px;border-to
 <div class="metric">Configured gates<strong>{status}</strong></div></section>
 <h2>Independent demonstrations</h2><table><thead><tr><th>Lab</th><th>Result</th><th>Tests</th></tr></thead><tbody>{rows}</tbody></table>
 <h2>Installable MCP audit preview</h2><p>Version {html.escape(package["version"])}. Wheel built and tested in a fresh Windows virtual environment, outside the source checkout.</p>
-<p><code>engineering-mcp-audit --expect add --probe-fixture</code></p>
-<p><a href="{BASE}/blob/main/reports/v6-package.json">Package checks and hashes</a> · <a href="{BASE}/releases">Release history</a></p>
-<h2>Scope and limitations</h2><p>These are pre-alpha educational demonstrations, not production-ready or a security certification. Bandit retained {len(bandit)} raw findings. Coverage excludes tests and does not claim coverage of child process execution. The static numbers are from the checked-in V6 reports; live CI is linked separately. No open-source license or adoption claim is made.</p>
+<p><code>engineering-mcp-audit --expect add --probe-fixture --include-contract &gt; baseline.json</code></p><p><code>engineering-mcp-audit --baseline baseline.json</code></p>
+<p><a href="{BASE}/blob/main/reports/v9-package.json">Package checks and hashes</a> · <a href="{BASE}/releases">Release history</a></p>
+<h2>Scope and limitations</h2><p>These are pre-alpha educational demonstrations, not production-ready or a security certification. Bandit retained {len(bandit)} raw findings. Coverage excludes tests and does not claim coverage of child process execution. The static numbers are from the checked-in V9 reports; live CI is linked separately. No open-source license or adoption claim is made.</p>
 <footer><a href="{BASE}/blob/main/MAINTAINERS.md">Maintenance</a> · <a href="{BASE}/blob/main/ROADMAP.md">Roadmap</a> · <a href="{BASE}/issues">Feedback</a> · <a href="{BASE}/blob/main/SECURITY.md">Security</a></footer>
 </body></html>"""
     out = ROOT / "docs"
