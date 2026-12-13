@@ -1,2 +1,5 @@
-# Native SDK required by the MCP integration demonstration.
 mcp==2.3.0
+jsonschema==4.26.0
+SALib==1.5.2
+numpy==2.2.6
+scipy==1.15.3

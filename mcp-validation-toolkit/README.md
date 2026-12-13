@@ -41,3 +41,17 @@ Success criteria: reproducible results, no real side-effectful tool calls by def
 Native SDK stdio server, initialization, tool discovery, schema inspection, actual tool invocation and malformed-argument handling. Requires the pinned MCP SDK. This is not a full conformance suite.
 
 From this directory, run `python -B -m unittest discover -p test*.py -v`. Run `python poc.py` for the demonstration. See the root README for dependencies and shared validation.
+
+## Reusable local server audit (V0.2)
+
+`audit.py` starts a trusted Python MCP server via the native SDK and performs discovery, pagination, expected tool checks and JSON Schema 2020-12 schema checks. By default it does not invoke tools. Active probes are confined to the bundled arithmetic fixture.
+
+```sh
+python audit.py --expect add
+python audit.py --expect add --probe-fixture
+python audit.py --server /path/to/trusted_server.py --expect tool_name
+```
+
+Exit codes: 0 checks passed, 1 checks failed, 2 execution blocked. Starting a server executes its code; only use trusted scripts in an isolated environment. This is a bounded stdio audit, not a full protocol certification or arbitrary remote scanner.
+
+Reference: https://py.sdk.modelcontextprotocol.io/

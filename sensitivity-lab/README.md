@@ -69,3 +69,19 @@ No domain-specific physics, geometry, hardware, private datasets or proprietary 
 Monte Carlo first- and total-order Sobol index estimates using Jansen estimators. Tests compare against analytical additive and interaction examples. Low-discrepancy Sobol sequences, Morris and optimizers remain planned.
 
 From this directory, run `python -B -m unittest discover -p test*.py -v`. Run `python poc.py` for the demonstration. See the root README for dependencies and shared validation.
+
+## Native scientific workflow (V0.2)
+
+`study.py` delegates sampling and analysis to SALib 1.5.2 and global optimization to SciPy 1.15.3. The model is a caller-provided scalar function and is evaluated on actual samples. The report includes evaluation counts, seeds and confidence intervals. The independent analytic Ishigami reference is used only in tests.
+
+Run from this directory after installing the root requirements:
+
+```sh
+python study.py --method sobol --samples 2048
+python study.py --method morris --samples 32
+python study.py --method optimize
+```
+
+Current scope: finite independent uniform inputs, first/total Sobol indices, Morris screening, unconstrained bounded scalar optimization. Correlated inputs, parallel orchestration and multiobjective optimization remain future work.
+
+Reference: https://salib.readthedocs.io/en/latest/user_guide/basics.html

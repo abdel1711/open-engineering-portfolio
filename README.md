@@ -46,3 +46,9 @@ Every project has a limited educational demonstration. A passing test is evidenc
 ## Validation evidence
 
 The current demonstrations passed 44 tests on Windows and 44 in an isolated Linux Docker container. See the [actual runner reports](reports/README.md) and [GitHub Actions](https://github.com/abdel1711/open-engineering-portfolio/actions). This is scoped POC evidence, not production certification.
+
+## Flagship workflows (V4)
+
+Three labs now include reusable or comparative workflows beyond the initial educational examples: [native scientific analysis](sensitivity-lab), [MCP contract audit](mcp-validation-toolkit), and [HTTP token-exposure comparison](secure-frontend-lab). All other labs and their original tests remain available. Full research hypotheses and production readiness remain unverified.
+
+V4 validation: 62 tests passed on Windows and 62 on Linux Docker. See [V4 evidence](reports/README.md#v4-evidence).

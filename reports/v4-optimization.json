@@ -1,0 +1,12 @@
+{
+  "method": "differential_evolution",
+  "scipy": "1.15.3",
+  "parameters": {
+    "x": 0.2999999999998626,
+    "y": -0.3999999999998711
+  },
+  "objective": 3.549044845097698e-26,
+  "evaluations": 2430,
+  "converged": false,
+  "seed": 7
+}

@@ -1,0 +1,32 @@
+{
+  "protocol_version": "2025-11-25",
+  "mode": "fixture_probe",
+  "tool_count": 1,
+  "checks": [
+    {
+      "check": "unique_tool_names",
+      "passed": true
+    },
+    {
+      "check": "expected:add",
+      "passed": true
+    },
+    {
+      "check": "input_schema:add",
+      "passed": true
+    },
+    {
+      "check": "output_schema:add",
+      "passed": true
+    },
+    {
+      "check": "fixture_valid_call",
+      "passed": true
+    },
+    {
+      "check": "fixture_invalid_call",
+      "passed": true
+    }
+  ],
+  "passed": true
+}
