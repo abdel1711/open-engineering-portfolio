@@ -1,5 +1,5 @@
 mcp==2.3.0
 jsonschema==4.26.0
-SALib==1.5.2
+SALib==1.6.0
 numpy==2.2.6
 scipy==1.15.3
