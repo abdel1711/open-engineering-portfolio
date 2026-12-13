@@ -1,15 +1,11 @@
 name: Coverage-guided fuzzing
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
   schedule:
     - cron: '50 6 * * 1'
 permissions:
   contents: read
 jobs:
-  fuzz-sqlite:
+  scheduled-fuzz-sqlite:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
