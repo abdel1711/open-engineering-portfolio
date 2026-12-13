@@ -23,7 +23,7 @@ jobs:
       - run: python -m pip install --no-deps dist/*.whl
       - run: python -m pip check
       - run: engineering-mcp-audit --expect add --probe-fixture
-        working-directory: ${ runner.temp }
+        working-directory: ${{ runner.temp }}
       - uses: actions/attest-build-provenance@977bb373ede98d70efdf65b84cb5f73e068dcc2a # v3
         with:
           subject-path: 'dist/*'
