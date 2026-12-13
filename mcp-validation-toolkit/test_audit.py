@@ -4,7 +4,7 @@ from pathlib import Path
 
 from audit import audit
 
-FIXTURE = Path(__file__).with_name("example_server.py")
+FIXTURE = Path(__file__).parent / "engineering_mcp_audit" / "example_server.py"
 
 
 class AuditTests(unittest.TestCase):

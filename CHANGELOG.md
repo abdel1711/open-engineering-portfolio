@@ -1,5 +1,10 @@
 # Changelog
 
+## V6/V7 maintenance preview
+- MCP audit package 0.3.0 built and smoke-tested outside the checkout.
+- Static evidence page, package CI, CodeQL workflow, scheduled dependency/container checks and maintenance roadmap.
+- No production certification, licensing change, or external adoption claim.
+
 ## V5 - quality and security readiness
 - Explicit quality configuration, dependency lock, reproducible audit commands and maintenance documentation.
 - See CI and generated reports for measured outcomes.

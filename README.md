@@ -62,3 +62,7 @@ See [contribution guidance](CONTRIBUTING.md), [security policy](SECURITY.md), [c
 80 tests passed in a clean Windows environment; combined measured coverage 90.42%. See [quality evidence](reports/V5-QUALITY.md) for the actual reports, scope and outstanding findings.
 
 [![CI](https://github.com/abdel1711/open-engineering-portfolio/actions/workflows/validate.yml/badge.svg)](https://github.com/abdel1711/open-engineering-portfolio/actions/workflows/validate.yml)
+
+## V6 installable preview and maintenance
+
+[Engineering MCP Audit 0.3.0](mcp-validation-toolkit/README.md) is a packaged local stdio audit. See the [actual installation report and artifact hashes](reports/v6-package.json), [V6 quality reports](reports/v6-gates.json), [maintenance policy](MAINTAINERS.md), [roadmap](ROADMAP.md) and [documentation page](docs/index.html). The source is public; no open-source license has been selected.

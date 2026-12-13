@@ -1,0 +1,17 @@
+name: Feature request
+description: Propose a narrowly scoped public improvement
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and intended use
+      description: Use synthetic or authorized public examples only.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Proposed acceptance criteria
+    validations:
+      required: true

@@ -1,15 +1,6 @@
-"""Real MCP SDK server with a synthetic, side-effect-free tool."""
+"""Compatibility entrypoint for the packaged synthetic fixture."""
 
-from mcp.server.mcpserver import MCPServer
-
-server = MCPServer("portfolio-fixture")
-
-
-@server.tool()
-def add(a: int, b: int) -> int:
-    """Add two integers."""
-    return a + b
-
+from engineering_mcp_audit.example_server import server
 
 if __name__ == "__main__":
     server.run(transport="stdio")

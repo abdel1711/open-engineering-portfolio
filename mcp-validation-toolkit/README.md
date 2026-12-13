@@ -55,3 +55,20 @@ python audit.py --server /path/to/trusted_server.py --expect tool_name
 Exit codes: 0 checks passed, 1 checks failed, 2 execution blocked. Starting a server executes its code; only use trusted scripts in an isolated environment. This is a bounded stdio audit, not a full protocol certification or arbitrary remote scanner.
 
 Reference: https://py.sdk.modelcontextprotocol.io/
+
+
+## Installable preview (0.3.0)
+
+The native SDK audit is packaged as a Python wheel with a console entry point.
+From the repository root in an isolated Python 3.12 environment:
+
+```sh
+python -m pip install --require-hashes -r requirements.lock.txt
+python -m pip install --no-deps ./mcp-validation-toolkit
+engineering-mcp-audit --expect add --probe-fixture
+```
+
+The packaged fixture is the only permitted active probe. Trusted external scripts
+can be discovered without invoking tools. This is a local stdio audit preview,
+not comprehensive protocol certification. No open-source license has been
+selected; this package is not published to PyPI.

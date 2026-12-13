@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "engineering-mcp-audit"
+version = "0.3.0"
+description = "Bounded local MCP contract audit"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["mcp==2.3.0", "jsonschema==4.26.0"]
+
+[project.scripts]
+engineering-mcp-audit = "engineering_mcp_audit.audit:main"
+
+[project.urls]
+Repository = "https://github.com/abdel1711/open-engineering-portfolio"
+
+[tool.setuptools]
+packages = ["engineering_mcp_audit"]

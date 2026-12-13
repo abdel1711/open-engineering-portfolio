@@ -1,0 +1,64 @@
+{
+  "package": "engineering-mcp-audit",
+  "version": "0.3.0",
+  "environment": "fresh Windows Python 3.12 virtual environment, outside source checkout",
+  "checks": {
+    "fixture": {
+      "protocol_version": "2025-11-25",
+      "mode": "fixture_probe",
+      "tool_count": 1,
+      "checks": [
+        {
+          "check": "unique_tool_names",
+          "passed": true
+        },
+        {
+          "check": "expected:add",
+          "passed": true
+        },
+        {
+          "check": "input_schema:add",
+          "passed": true
+        },
+        {
+          "check": "output_schema:add",
+          "passed": true
+        },
+        {
+          "check": "fixture_valid_call",
+          "passed": true
+        },
+        {
+          "check": "fixture_invalid_call",
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "missing_expected_exit": 1,
+    "missing_server_exit": 2,
+    "pip_check_exit": 0
+  },
+  "artifacts": [
+    {
+      "filename": "engineering_mcp_audit-0.3.0-py3-none-any.whl",
+      "sha256": "9c2bedb822e543ace52dc1d8ac474752697ff238bba91032c17609777cf33a6c",
+      "size": 5578
+    },
+    {
+      "filename": "engineering_mcp_audit-0.3.0.tar.gz",
+      "sha256": "5b006d2fd28b4accb473757b2d16c696d641b94a7b4c288a7722e52131f9be5d",
+      "size": 4700
+    }
+  ],
+  "wheel_paths": [
+    "engineering_mcp_audit/__init__.py",
+    "engineering_mcp_audit/audit.py",
+    "engineering_mcp_audit/example_server.py",
+    "engineering_mcp_audit-0.3.0.dist-info/METADATA",
+    "engineering_mcp_audit-0.3.0.dist-info/WHEEL",
+    "engineering_mcp_audit-0.3.0.dist-info/entry_points.txt",
+    "engineering_mcp_audit-0.3.0.dist-info/top_level.txt",
+    "engineering_mcp_audit-0.3.0.dist-info/RECORD"
+  ]
+}
