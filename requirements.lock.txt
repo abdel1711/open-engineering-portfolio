@@ -1139,9 +1139,9 @@ rpds-py==2026.9.1 \
     # via
     #   jsonschema
     #   referencing
-salib==1.5.2 \
-    --hash=sha256:6f4b6bebc1eeed1d081c8f951fa8c2ad7b0cd8a7159d206af48ef137cc806c43 \
-    --hash=sha256:a8eeedc4e87cf070f7ef450b76cdecd120d1e5c602a9c35855ec7777591f949f
+salib==1.6.0 \
+    --hash=sha256:122d25816137a50b5e972a206de7118961e202a6fb0922d9ec874fd49fdbbf5f \
+    --hash=sha256:4bb4f03651543fd883c849e73595bca1e8b5e5e0b6562f6902262ef9bde615df
     # via -r requirements.txt
 scipy==1.15.3 \
     --hash=sha256:05dc6abcd105e1a29f95eada46d4a3f251743cfd7d3ae8ddb4088047f24ea477 \
