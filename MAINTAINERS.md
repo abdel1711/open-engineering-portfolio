@@ -18,3 +18,7 @@ Feedback and bug reports are welcome through issues. Report using synthetic or a
 ## Ownership
 
 The repository owner controls release and licensing decisions. Automated tools produce evidence; human review remains responsible for interpretation. An AI review is not an external certification.
+
+## Provenance
+
+The attested package workflow builds from main and uses GitHub artifact attestations. Verify the actual downloaded artifact with gh attestation verify FILE --repo abdel1711/open-engineering-portfolio. Only artifacts that verify may be described as attested.

@@ -1,5 +1,9 @@
 # Changelog
 
+## V8 - trust readiness
+- Immutable workflow references, hashed developer and fuzz dependencies, private reporting, and coverage-guided fuzzing.
+- Package 0.3.1 with CI provenance workflow; no licensing change.
+
 ## V6/V7 maintenance preview
 - MCP audit package 0.3.0 built and smoke-tested outside the checkout.
 - Static evidence page, package CI, CodeQL workflow, scheduled dependency/container checks and maintenance roadmap.

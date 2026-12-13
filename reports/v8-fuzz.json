@@ -1,0 +1,11 @@
+{
+  "engine": "Atheris 3.1.0",
+  "target": "SQLite data quality",
+  "seed": 17,
+  "requested_runs": 10000,
+  "exit_code": 0,
+  "engine_summary": [
+    "#10000\tDONE   cov: 46 ft: 112 corp: 21/254b lim: 74 exec/s: 10000 rss: 44Mb",
+    "Done 10000 runs in 1 second(s)"
+  ]
+}
