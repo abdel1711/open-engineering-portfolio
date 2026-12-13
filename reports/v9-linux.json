@@ -1,0 +1,68 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux",
+  "labs": [
+    {
+      "lab": "sensitivity-lab",
+      "tests_run": 15,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "model-distillation-lab",
+      "tests_run": 5,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "mcp-validation-toolkit",
+      "tests_run": 15,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "agent-context-toolkit",
+      "tests_run": 7,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "graphrag-toolkit",
+      "tests_run": 6,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "data-engineering-toolkit",
+      "tests_run": 11,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "devops-automation-toolkit",
+      "tests_run": 4,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "predictive-graph-intelligence",
+      "tests_run": 5,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "entity-relation-attention-lab",
+      "tests_run": 6,
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "lab": "secure-frontend-lab",
+      "tests_run": 11,
+      "status": "PASS",
+      "exit_code": 0
+    }
+  ],
+  "total_tests": 85,
+  "all_passed": true
+}

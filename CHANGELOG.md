@@ -1,5 +1,10 @@
 # Changelog
 
+## V9 — MCP contract regression audit
+- Native SDK snapshots, structural drift detection and SHA-256 fingerprints.
+- Five additional tests including two real synthetic SDK servers and malformed baseline cases.
+- Package 0.4.0 and updated public evidence page.
+
 ## V8 - trust readiness
 - Immutable workflow references, hashed developer and fuzz dependencies, private reporting, and coverage-guided fuzzing.
 - Package 0.3.1 with CI provenance workflow; no licensing change.

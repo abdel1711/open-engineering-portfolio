@@ -2,7 +2,7 @@
 
 ## Supported scope
 
-The current 0.3.x MCP audit preview and the latest public portfolio revision receive best-effort security fixes. Older snapshots are not supported. The educational HTTP fixtures must never be exposed publicly; this is not production authentication.
+The current 0.4.x MCP audit preview and the latest public portfolio revision receive best-effort security fixes. Older snapshots are not supported. The educational HTTP fixtures must never be exposed publicly; this is not production authentication.
 
 ## Report privately
 

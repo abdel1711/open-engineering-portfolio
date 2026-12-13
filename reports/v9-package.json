@@ -1,0 +1,119 @@
+{
+  "package": "engineering-mcp-audit",
+  "version": "0.4.0",
+  "environment": "fresh Windows Python 3.12 virtual environment outside source checkout",
+  "checks": {
+    "fixture": {
+      "protocol_version": "2025-11-25",
+      "mode": "fixture_probe",
+      "tool_count": 1,
+      "checks": [
+        {
+          "check": "unique_tool_names",
+          "passed": true
+        },
+        {
+          "check": "expected:add",
+          "passed": true
+        },
+        {
+          "check": "input_schema:add",
+          "passed": true
+        },
+        {
+          "check": "output_schema:add",
+          "passed": true
+        },
+        {
+          "check": "fixture_valid_call",
+          "passed": true
+        },
+        {
+          "check": "fixture_invalid_call",
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "contract": {
+        "schema_version": 1,
+        "tools": {
+          "add": {
+            "input_schema": {
+              "properties": {
+                "a": {
+                  "title": "A",
+                  "type": "integer"
+                },
+                "b": {
+                  "title": "B",
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "a",
+                "b"
+              ],
+              "type": "object",
+              "title": "addArguments"
+            },
+            "output_schema": {
+              "properties": {
+                "result": {
+                  "title": "Result",
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "result"
+              ],
+              "type": "object",
+              "title": "addOutput"
+            }
+          }
+        }
+      }
+    },
+    "roundtrip": {
+      "protocol_version": "2025-11-25",
+      "mode": "discovery",
+      "tool_count": 1,
+      "checks": [
+        {
+          "check": "unique_tool_names",
+          "passed": true
+        },
+        {
+          "check": "input_schema:add",
+          "passed": true
+        },
+        {
+          "check": "output_schema:add",
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "contract_diff": {
+        "added": [],
+        "removed": [],
+        "changed": [],
+        "before_sha256": "037cd9c8c05bfb3f1447a2a095514e1be92963d24bda7032a23d9865fb3f822e",
+        "after_sha256": "037cd9c8c05bfb3f1447a2a095514e1be92963d24bda7032a23d9865fb3f822e",
+        "passed": true
+      }
+    },
+    "missing_baseline_exit": 2,
+    "pip_check_exit": 0
+  },
+  "artifacts": [
+    {
+      "filename": "engineering_mcp_audit-0.4.0-py3-none-any.whl",
+      "sha256": "2991627891669d6571665a8756dd2ba782f508ea858e88a5c078d2ae87ba0a5d",
+      "size": 7698
+    },
+    {
+      "filename": "engineering_mcp_audit-0.4.0.tar.gz",
+      "sha256": "bc904218f9243b00940083f568e395802f93b477d0c765779fa021ff87b19bc9",
+      "size": 6689
+    }
+  ]
+}

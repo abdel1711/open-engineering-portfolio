@@ -11,8 +11,12 @@ from jsonschema.exceptions import SchemaError
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 
+from engineering_mcp_audit.contract import compare, read_baseline, snapshot
 
-async def audit(script, expected=(), probe_fixture=False):
+
+async def audit(
+    script, expected=(), probe_fixture=False, *, include_contract=False, baseline=None
+):
     script = Path(script).resolve(strict=True)
     if not script.is_file() or script.suffix != ".py":
         raise ValueError("A trusted local Python server script is required")
@@ -72,13 +76,23 @@ async def audit(script, expected=(), probe_fixture=False):
                     not result.is_error and result.content[0].text == "5",
                 )
                 check("fixture_invalid_call", bad.is_error)
-            return {
+            report = {
                 "protocol_version": init.protocol_version,
                 "mode": "fixture_probe" if probe_fixture else "discovery",
                 "tool_count": len(tools),
                 "checks": checks,
                 "passed": all(c["passed"] for c in checks),
             }
+            if include_contract or baseline is not None:
+                current = snapshot(tools)
+                if baseline is not None:
+                    report["contract_diff"] = compare(baseline, current)
+                    report["passed"] = (
+                        report["passed"] and report["contract_diff"]["passed"]
+                    )
+                if include_contract:
+                    report["contract"] = current
+            return report
 
 
 def main():
@@ -95,10 +109,30 @@ def main():
         action="store_true",
         help="Allow tool invocation only on the bundled arithmetic fixture",
     )
+    p.add_argument(
+        "--include-contract",
+        action="store_true",
+        help="Include tool schemas in JSON; inspect for sensitive metadata before sharing",
+    )
+    p.add_argument(
+        "--baseline",
+        type=Path,
+        help="Compare against a previous --include-contract report or snapshot",
+    )
     a = p.parse_args()
     try:
+        baseline = read_baseline(a.baseline) if a.baseline else None
         r = asyncio.run(
-            asyncio.wait_for(audit(a.server, a.expect, a.probe_fixture), 30)
+            asyncio.wait_for(
+                audit(
+                    a.server,
+                    a.expect,
+                    a.probe_fixture,
+                    include_contract=a.include_contract,
+                    baseline=baseline,
+                ),
+                30,
+            )
         )
     except Exception as e:
         print(json.dumps({"status": "BLOCKED", "error_type": type(e).__name__}))

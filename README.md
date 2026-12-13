@@ -74,3 +74,7 @@ See [contribution guidance](CONTRIBUTING.md), [security policy](SECURITY.md), [c
 ## V8 trust and maintenance
 
 The runtime and development dependency locks record exact versions and SHA-256 hashes. GitHub Actions use verified commit references. Private vulnerability reporting is enabled. The [fuzzing campaign](reports/v8-fuzz.json) ran 10,000 Atheris inputs with no crash; the [quality report](reports/v8-gates.json) preserves tool outcomes. The container security gate remains unsuppressed. The 0.3.1 package attestation is only valid when verified against the actual artifact. No open-source license or community adoption is claimed.
+
+## V9 — contract regression audit
+
+The installable MCP audit 0.4.0 captures an SDK-discovered contract and detects added, removed and structurally changed tools before upgrades. See [the CLI and scope](mcp-validation-toolkit/README.md#contract-regression-audit-040), [clean installation evidence](reports/v9-package.json), [current tests](reports/v9-tests.json) and [quality gates](reports/v9-gates.json). Snapshots may contain sensitive schema metadata; only the bundled synthetic arithmetic fixture is represented in the public report. Historical V3–V8 reports are retained. The source remains a public preview without an approved open-source license.
