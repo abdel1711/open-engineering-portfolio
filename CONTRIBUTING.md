@@ -1,6 +1,6 @@
 # Contributing
 
-This is a public pre-alpha engineering portfolio. An open-source license has not yet been selected; do not assume permission to redistribute or submit third-party code.
+This is a public pre-alpha engineering portfolio with a scoped MIT-licensed component. Code contributions are welcome to [MCP Validation Toolkit](mcp-validation-toolkit/CONTRIBUTING.md) under its MIT license. The other nine labs remain outside that grant; see [licensing scope](LICENSE-SCOPE.md). Do not assume permission to redistribute other materials or submit third-party code without rights.
 
 For feedback, open an issue describing the problem, reproduction, expected/observed behavior and environment. Use only synthetic or authorized public examples. Never include secrets or personal data.
 
