@@ -1,5 +1,8 @@
 name: Attested package
 on:
+  push:
+    branches: [main]
+    paths: ['mcp-validation-toolkit/pyproject.toml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -64,3 +67,44 @@ jobs:
         with:
           name: attested-package
           path: dist/*
+
+  publish:
+    needs: attest
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'abdel1711/open-engineering-portfolio'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+      attestations: read
+    steps:
+      - name: Verify and publish the exact attested distributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name attested-package --dir release-dist
+          cd release-dist
+          shopt -s nullglob
+          wheels=(engineering_mcp_audit-*-py3-none-any.whl)
+          archives=(engineering_mcp_audit-*.tar.gz)
+          [[ ${#wheels[@]} -eq 1 && ${#archives[@]} -eq 1 ]]
+          wheel="${wheels[0]}"
+          archive="${archives[0]}"
+          [[ "$wheel" =~ ^engineering_mcp_audit-([0-9]+\.[0-9]+\.[0-9]+)-py3-none-any\.whl$ ]]
+          version="${BASH_REMATCH[1]}"
+          [[ "$archive" == "engineering_mcp_audit-$version.tar.gz" ]]
+          tag="mcp-audit-v$version-preview"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to overwrite artifacts."
+            exit 1
+          fi
+          for file in "$wheel" "$archive"; do
+            gh attestation verify "$file" --repo "$GITHUB_REPOSITORY" --source-digest "$GITHUB_SHA" --source-ref refs/heads/main --signer-workflow "$GITHUB_REPOSITORY/.github/workflows/provenance.yml" --deny-self-hosted-runners
+            digest="$(sha256sum "$file" | cut -d ' ' -f 1)"
+            gh attestation download "$file" --repo "$GITHUB_REPOSITORY"
+            mv "sha256:$digest.jsonl" "$file.intoto.jsonl"
+            gh attestation verify "$file" --bundle "$file.intoto.jsonl" --repo "$GITHUB_REPOSITORY" --source-digest "$GITHUB_SHA" --source-ref refs/heads/main --signer-workflow "$GITHUB_REPOSITORY/.github/workflows/provenance.yml" --deny-self-hosted-runners
+          done
+          sha256sum "$wheel" "$archive" > SHA256SUMS.txt
+          gh release create "$tag" "$wheel" "$archive" "$wheel.intoto.jsonl" "$archive.intoto.jsonl" SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Engineering MCP Audit $version — MIT preview" --notes "Scoped MIT toolkit only. Built, license-checked, smoke-tested and attested in GitHub Actions from commit $GITHUB_SHA. The attached attestations were verified before publication. No portfolio-wide license, production certification or external adoption is claimed."
