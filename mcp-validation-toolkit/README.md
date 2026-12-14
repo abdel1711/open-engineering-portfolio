@@ -4,7 +4,7 @@
 
 A general-purpose contract testing and diagnostics toolkit for Model Context Protocol servers, designed around published protocol specifications and supported transports.
 
-Status: design / pre-alpha; no conformance results are claimed.
+Status: installable pre-alpha; scoped test evidence is available. This is not a full protocol conformance suite.
 
 ## Proposed features
 
@@ -70,8 +70,7 @@ engineering-mcp-audit --expect add --probe-fixture
 
 The packaged fixture is the only permitted active probe. Trusted external scripts
 can be discovered without invoking tools. This is a local stdio audit preview,
-not comprehensive protocol certification. No open-source license has been
-selected; this package is not published to PyPI.
+not comprehensive protocol certification. Versions 0.3.x were published before the licensing decision; this package is not published to PyPI.
 
 The 0.3.1 preview uses a locked build environment and the attested-package workflow. The 0.3.0 installation evidence remains historical.
 
@@ -94,3 +93,18 @@ Exit 0 = identical valid contract, 1 = drift or failed checks, 2 = blocked or
 invalid baseline. Baselines are limited to 2 MB; schema metadata may be
 sensitive, so keep snapshots local unless explicitly reviewed for publication.
 No external tool is invoked during discovery.
+
+## Open-source release (0.4.1)
+
+The original source, tests and documentation of this toolkit are licensed
+under [MIT](LICENSE), starting with this version. Other portfolio components
+are outside that grant; see the [licensing boundary](../LICENSE-SCOPE.md).
+Third-party dependencies retain their own licenses.
+
+Install from a verified GitHub release or build from the locked source. See
+[contribution and quick-start guidance](CONTRIBUTING.md). Report bugs and
+use cases with synthetic examples through the repository issues. Do not
+share private schemas, credentials or other sensitive materials.
+
+[Releases](https://github.com/abdel1711/open-engineering-portfolio/releases) ·
+[Security policy](../SECURITY.md) · [Roadmap](../ROADMAP.md).
