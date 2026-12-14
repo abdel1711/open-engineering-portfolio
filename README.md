@@ -29,13 +29,13 @@ Ten independent project concepts, each with a concrete problem, a proposed archi
 
 ## What's next?
 
-Extend the narrow demonstrations, establish licensing, and independently measure full research hypotheses before making release claims. The roadmaps are proposals, not delivery commitments.
+Extend the narrow demonstrations, maintain the scoped open-source MCP toolkit, and independently measure full research hypotheses before making release claims. The roadmaps are proposals, not delivery commitments.
 
 Feedback on scope, relevant existing tools and missing use cases is welcome through GitHub discussions or issues if enabled.
 
 ## License and status
 
-This public repository is a design portfolio. A license has not yet been selected; no open-source license is asserted. Do not assume permission to reuse or redistribute its contents beyond applicable law and GitHub's terms. Project descriptions were prepared with AI assistance.
+This is a mixed-license public portfolio. **Only [MCP Validation Toolkit](mcp-validation-toolkit/) is MIT-licensed**, starting with version 0.4.1. The other nine labs are not granted an open-source license. See [the precise licensing boundary](LICENSE-SCOPE.md). Third-party licenses and GitHub terms are unaffected. Project descriptions were prepared with AI assistance.
 
 ## Run all demonstrations' tests
 
@@ -65,7 +65,7 @@ See [contribution guidance](CONTRIBUTING.md), [security policy](SECURITY.md), [c
 
 ## V6 installable preview and maintenance
 
-[Engineering MCP Audit 0.3.0](mcp-validation-toolkit/README.md) is a packaged local stdio audit. See the [actual installation report and artifact hashes](reports/v6-package.json), [V6 quality reports](reports/v6-gates.json), [maintenance policy](MAINTAINERS.md), [roadmap](ROADMAP.md) and [documentation page](docs/index.html). The source is public; no open-source license has been selected.
+[Engineering MCP Audit 0.3.0](mcp-validation-toolkit/README.md) is a packaged local stdio audit. See the [actual installation report and artifact hashes](reports/v6-package.json), [V6 quality reports](reports/v6-gates.json), [maintenance policy](MAINTAINERS.md), [roadmap](ROADMAP.md) and [documentation page](docs/index.html). At V6 the source was public without an approved open-source license.
 
 **Project website:** https://abdel1711.github.io/open-engineering-portfolio/
 
@@ -73,8 +73,12 @@ See [contribution guidance](CONTRIBUTING.md), [security policy](SECURITY.md), [c
 
 ## V8 trust and maintenance
 
-The runtime and development dependency locks record exact versions and SHA-256 hashes. GitHub Actions use verified commit references. Private vulnerability reporting is enabled. The [fuzzing campaign](reports/v8-fuzz.json) ran 10,000 Atheris inputs with no crash; the [quality report](reports/v8-gates.json) preserves tool outcomes. The container security gate remains unsuppressed. The 0.3.1 package attestation is only valid when verified against the actual artifact. No open-source license or community adoption is claimed.
+The runtime and development dependency locks record exact versions and SHA-256 hashes. GitHub Actions use verified commit references. Private vulnerability reporting is enabled. The [fuzzing campaign](reports/v8-fuzz.json) ran 10,000 Atheris inputs with no crash; the [quality report](reports/v8-gates.json) preserves tool outcomes. The container security gate remains unsuppressed. The 0.3.1 package attestation is only valid when verified against the actual artifact. At V8 no open-source license or community adoption was claimed.
 
 ## V9 — contract regression audit
 
-The installable MCP audit 0.4.0 captures an SDK-discovered contract and detects added, removed and structurally changed tools before upgrades. See [the CLI and scope](mcp-validation-toolkit/README.md#contract-regression-audit-040), [clean installation evidence](reports/v9-package.json), [current tests](reports/v9-tests.json) and [quality gates](reports/v9-gates.json). Snapshots may contain sensitive schema metadata; only the bundled synthetic arithmetic fixture is represented in the public report. Historical V3–V8 reports are retained. The source remains a public preview without an approved open-source license.
+The installable MCP audit 0.4.0 captures an SDK-discovered contract and detects added, removed and structurally changed tools before upgrades. See [the CLI and scope](mcp-validation-toolkit/README.md#contract-regression-audit-040), [clean installation evidence](reports/v9-package.json), [current tests](reports/v9-tests.json) and [quality gates](reports/v9-gates.json). Snapshots may contain sensitive schema metadata; only the bundled synthetic arithmetic fixture is represented in the public report. Historical V3–V8 reports are retained. At V9 the source remained a public preview without an approved open-source license.
+
+## V10 — scoped open-source MCP toolkit
+
+[MCP Validation Toolkit 0.4.1](mcp-validation-toolkit/) adopts the MIT license for the toolkit only. See [license](mcp-validation-toolkit/LICENSE), [contributor quick start](mcp-validation-toolkit/CONTRIBUTING.md) and [scope](LICENSE-SCOPE.md). The portfolio is not licensed as a whole; no external adoption or production certification is claimed. Check current CI and release artifacts for validation of this version.

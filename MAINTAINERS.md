@@ -13,7 +13,7 @@ The portfolio is maintained as a public engineering preview. There is no claim o
 
 ## Community readiness
 
-Feedback and bug reports are welcome through issues. Report using synthetic or authorized examples. No participation, usage numbers or endorsement may be invented. Contributions involving code are subject to an approved licensing policy. The project makes no guaranteed response-time or support commitment.
+Feedback and bug reports are welcome through issues. Report using synthetic or authorized examples. No participation, usage numbers or endorsement may be invented. Code contributions to the MCP toolkit are accepted subject to its MIT license and contribution guidance; all other labs are outside that grant. See LICENSE-SCOPE.md. The project makes no guaranteed response-time or support commitment.
 
 ## Ownership
 

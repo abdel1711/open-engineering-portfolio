@@ -1,5 +1,10 @@
 # Changelog
 
+## V10 — scoped MIT licensing
+- MCP audit 0.4.1: original toolkit source, tests and documentation under MIT; no repository-wide license.
+- License metadata in package distributions and contributor onboarding.
+- Check the current workflow results for validation; historical reports remain unchanged.
+
 ## V9 — MCP contract regression audit
 - Native SDK snapshots, structural drift detection and SHA-256 fingerprints.
 - Five additional tests including two real synthetic SDK servers and malformed baseline cases.

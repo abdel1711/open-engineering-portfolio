@@ -4,9 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "engineering-mcp-audit"
-version = "0.4.0"
+version = "0.4.1"
 description = "Bounded local MCP contract audit"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.13"
 dependencies = ["mcp==2.3.0", "jsonschema==4.26.0"]
 
