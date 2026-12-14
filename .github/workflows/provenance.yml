@@ -20,6 +20,37 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install --require-hashes -r requirements-dev.lock.txt
       - run: python -m build --no-isolation --wheel --sdist --outdir dist mcp-validation-toolkit
+      - name: Verify scoped MIT license in distributions
+        run: |
+          python - <<'PY'
+          from email.parser import BytesParser
+          from pathlib import Path
+          import tarfile
+          import tomllib
+          import zipfile
+
+          project = Path("mcp-validation-toolkit")
+          license_text = (project / "LICENSE").read_bytes()
+          meta = tomllib.loads((project / "pyproject.toml").read_text())["project"]
+          assert meta["license"] == "MIT"
+          assert not Path("LICENSE").exists(), "Unexpected repository-wide license"
+          wheel, = Path("dist").glob("*.whl")
+          sdist, = Path("dist").glob("*.tar.gz")
+          with zipfile.ZipFile(wheel) as archive:
+              metadata, = (name for name in archive.namelist() if name.endswith(".dist-info/METADATA"))
+              notice, = (name for name in archive.namelist() if name.endswith(".dist-info/licenses/LICENSE"))
+              assert archive.read(notice) == license_text
+              info = BytesParser().parsebytes(archive.read(metadata))
+              assert info["License-Expression"] == "MIT"
+              assert info["Version"] == meta["version"]
+          with tarfile.open(sdist) as archive:
+              prefix = f'engineering_mcp_audit-{meta["version"]}/'
+              assert archive.extractfile(prefix + "LICENSE").read() == license_text
+              info = BytesParser().parsebytes(archive.extractfile(prefix + "PKG-INFO").read())
+              assert info["License-Expression"] == "MIT"
+              assert info["Version"] == meta["version"]
+          print("Both distributions contain the scoped MIT license and matching metadata")
+          PY
       - run: python -m pip install --no-deps dist/*.whl
       - run: python -m pip check
       - run: |
